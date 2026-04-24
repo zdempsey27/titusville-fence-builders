@@ -1,64 +1,63 @@
 export const aboutContent = {
   hero: {
-    heading: "Fencing Built Right in the Florida Heartland",
-    subtitle: "Sebring Fence Builders has served Highlands County and the surrounding communities with quality workmanship and honest pricing.",
+    heading: "About Titusville Fence Builders",
+    subtitle: "A locally owned fencing contractor serving Brevard County — built on straight talk and work that lasts.",
   },
   main: {
     heading: "Who We Are",
     paragraphs: [
-      "Sebring Fence Builders is a locally owned fencing contractor serving Highlands County and the surrounding communities of the Florida Heartland. We build and repair fences for homeowners, farmers, and businesses — from vinyl privacy fences in Sun 'n Lake to cattle fencing across the rural stretches of Highlands and Hardee counties.",
-      "Our crews understand this region. The sandy soil, the summer storm season, the intense UV exposure that fades and degrades lesser materials — all of it factors into how we set posts, what materials we recommend, and how we build for the long haul. We don't cut corners, and we don't oversell.",
-      "Every job gets the same standard: proper post depth, quality materials, clean installation, and a finished product the client is satisfied with. We back our work, and we're straightforward to reach when you have questions.",
+      "Titusville Fence Builders is a locally operated fencing contractor serving residential and commercial customers throughout Brevard County. We're based in Titusville and cover the full stretch of North and Central Brevard — from Scottsmoor and Mims in the north down through Cocoa, Rockledge, and the barrier islands to the east.",
+      "Our work covers the full range of fence types — chain-link, vinyl, wood, ornamental iron, aluminum, and agricultural fencing for rural properties. We also handle repair work on damaged or aging fences when full replacement isn't necessary. Every job gets the same attention to detail regardless of size.",
+      "The Space Coast creates specific demands for outdoor structures: salt air off the Indian River and the Atlantic, sandy soil in low-lying areas, and the seasonal storm load that comes with living in coastal Florida. Our installation methods account for all of it — proper post depth, corrosion-resistant hardware, and materials chosen to perform in this environment long-term.",
     ],
   },
   coreValues: {
     heading: "How We Work",
     values: [
       {
-        heading: "Honest Estimates",
-        content: "We give you a straight price before any work starts. No hidden fees, no surprise charges after the job is done.",
-      },
-      {
-        heading: "Local Knowledge",
-        content: "We know the soil conditions, the storm patterns, and what fencing holds up in this part of Florida. That experience shows in the work.",
-      },
-      {
-        heading: "Reliable Scheduling",
-        content: "We show up when we say we will and communicate clearly if anything changes. Your time matters.",
+        heading: "Honest Assessments",
+        content: "We tell you what the fence actually needs — not what generates the highest invoice. If your existing fence is repairable, we'll say so instead of pushing a full replacement.",
       },
       {
         heading: "Quality Materials",
-        content: "We use fence materials rated for Florida's heat, humidity, and hurricane-season winds — not the cheapest option that looks fine on day one.",
+        content: "We use pressure-treated lumber, vinyl-coated hardware, and corrosion-resistant components appropriate for Florida's coastal environment — not the cheapest option that's available.",
+      },
+      {
+        heading: "Clean Workmanship",
+        content: "Posts are plumb, panels are level, and gates hang properly. The details that determine how long a fence actually lasts don't get skipped on our jobs.",
+      },
+      {
+        heading: "Direct Communication",
+        content: "You deal with the same people from estimate to completion. If something changes on the job, you hear about it before we proceed — not on the final invoice.",
       },
     ],
   },
   whyTrustUs: {
-    heading: "Why Locals Choose Us",
+    heading: "Why Clients Work With Us",
     values: [
       {
         title: "Licensed",
-        description: "Fully licensed and insured for residential and commercial fence work in Florida.",
+        description: "Fully licensed for fence installation in Brevard County, Florida.",
+      },
+      {
+        title: "Insured",
+        description: "We carry liability coverage on every job so you're protected throughout the project.",
       },
       {
         title: "Local",
-        description: "We're based in Sebring — not a national chain dispatching from two counties over.",
+        description: "Based in Titusville — familiar with local codes, soil conditions, and HOA requirements.",
       },
       {
-        title: "Experienced",
-        description: "Years of fence installations across Highlands County and the surrounding region.",
-      },
-      {
-        title: "Accountable",
-        description: "We stand behind what we install. If something isn't right, we make it right.",
+        title: "Transparent",
+        description: "Written estimates with clear scope — no vague line items or surprise charges at the end.",
       },
     ],
-    closingParagraph:
-      "Sebring Fence Builders handles residential, agricultural, and commercial fencing throughout Highlands County. Call us at (863) 451-9795 for a free estimate.",
+    closingParagraph: "When you hire Titusville Fence Builders, you're working with a contractor who has a stake in this community — not a franchise operation sending out-of-area crews to Brevard County.",
   },
   cta: {
-    heading: "Ready to Get Started?",
-    content: "Contact Sebring Fence Builders today for a free, no-pressure estimate on your fencing project.",
-    ctaText: "Request Your Free Estimate",
+    heading: "Get a Free Estimate",
+    content: "Ready to start your fence project? Call (321) 448-0175 or fill out the form and we'll schedule a site visit to measure and quote the job.",
+    ctaText: "Contact Us",
   },
 };
 export default aboutContent;

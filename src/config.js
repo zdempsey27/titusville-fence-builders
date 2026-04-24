@@ -26,28 +26,28 @@ function getFirstImage(prefix) {
 // MASTER DETAILS — EDIT THIS SECTION ONLY
 // ============================================================================
 
-const BUSINESS_NAME = "Sebring Fence Builders";
-const SITE_URL = "https://sebringfencebuilders.com";
+const BUSINESS_NAME = "Titusville Fence Builders";
+const SITE_URL = "https://titusvillefencebuilders.com";
 const TAGLINE = "Quality Fencing You Can Trust";
-const PHONE_DISPLAY = "(863) 451-9795";
-const PHONE_TEL = "tel:+18634519795";
-const PHONE_RAW = "8634519795";
+const PHONE_DISPLAY = "(321) 448-0175";
+const PHONE_TEL = "tel:+13214480175";
+const PHONE_RAW = "3214480175";
 const EMAIL = "";
-const CLIENT_EMAIL = "client@domain.com";
+const CLIENT_EMAIL = "";
 
-const CITY = "Sebring";
+const CITY = "Titusville";
 const STATE = "Florida";
 const STATE_ABBR = "FL";
-const COUNTY = "Highlands County";
-const REGION = "Florida Heartland Region";
-const GEO_LAT = 27.4958;
-const GEO_LNG = -81.4512;
+const COUNTY = "Brevard County";
+const REGION = "Space Coast";
+const GEO_LAT = 28.5123;
+const GEO_LNG = -80.8220;
 
-const PRIMARY_COLOR = "#1B3A5F";
-const PRIMARY_DARK = "#0F2840";
-const SECONDARY_COLOR = "#2D6B3F";
-const ACCENT_COLOR = "#C9A227";
-const OVERLAY_COLOR = "27, 58, 95"; // RGB values of PRIMARY_COLOR for rgba() overlays
+const PRIMARY_COLOR = "#0D1B2A";
+const PRIMARY_DARK = "#060F18";
+const SECONDARY_COLOR = "#5C6B7A";
+const ACCENT_COLOR = "#E05A2B";
+const OVERLAY_COLOR = "13, 27, 42"; // RGB values of PRIMARY_COLOR for rgba() overlays
 
 // Hero & Trust Signals — customize per client
 const HERO_TAGLINE = "PROFESSIONAL FENCE INSTALLATION";
@@ -80,15 +80,15 @@ const STATS = [
 // Just type the area names — slugs generate automatically.
 // Put your primary city FIRST.
 const SERVICE_AREA_NAMES = [
-  "Sebring",
-  "Avon Park",
-  "Lake Placid",
-  "Frostproof",
-  "Wauchula",
-  "Arcadia",
-  "Okeechobee",
-  "Lake Wales",
-  "Fort Meade",
+  "Titusville",
+  "Mims",
+  "Port St. John",
+  "Cocoa",
+  "Rockledge",
+  "Merritt Island",
+  "Cape Canaveral",
+  "Oak Hill",
+  "Scottsmoor",
 ];
 
 // ============================================================================

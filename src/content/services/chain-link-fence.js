@@ -1,100 +1,83 @@
 export const chainLinkFenceContent = {
   seo: {
     title: "Chain-Link Fence Installation in {city}, {stateAbbr} | {businessName}",
-    description:
-      "Chain-link fence installation and repair in {city}, {stateAbbr}. Residential, commercial, and agricultural. Call {phone} for a free estimate.",
+    description: "Chain-link fence installation and repair in {city} and {county} County, {stateAbbr}. Residential, commercial, and industrial. Call {phone} for a free estimate.",
   },
   hero: {
     heading: "Chain-Link Fence Installation in {city}, {stateAbbr}",
-    subtitle:
-      "Durable, affordable chain-link fencing for residential yards, commercial sites, and agricultural properties across {county}.",
+    subtitle: "Durable, cost-effective fencing for residential lots, commercial perimeters, and utility areas across {county} County.",
     ctaText: "Get a Free Estimate",
   },
   intro: {
-    formHeading: "Request a Chain-Link Fence Quote",
-    content:
-      "Chain-link fencing is one of the most practical and cost-effective options for property owners in {city} and across {county}. It defines boundaries, provides security, and maintains airflow — a real advantage in {city}'s subtropical climate. {businessName} installs chain-link for homeowners, businesses, and agricultural operations throughout the {region}, with specifications matched to each application.",
+    formHeading: "Free Chain-Link Fence Estimate",
+    content: "Chain-link fencing is one of the most practical options for property owners who need a solid boundary without high material costs. {businessName} installs chain-link fences for residential backyards, commercial perimeters, sports enclosures, and utility areas throughout {city} and {county} County. Available in multiple heights with galvanized or vinyl-coated finishes, chain-link holds up against {stateAbbr}'s humidity, salt air, and seasonal storms when installed correctly with the right materials.",
   },
   sections: [
     {
-      heading: "Chain-Link Options for Every Application",
-      content:
-        "Not all chain-link is built the same. We offer galvanized steel for maximum durability, vinyl-coated chain-link in black or green for a cleaner appearance, and options from 3-foot residential to 10-foot commercial heights. Privacy slats can be woven through the mesh for added screening. Whether you're securing a backyard in a subdivision near Lake Jackson or enclosing a commercial lot on US-27, we match the gauge, height, and finish to your specific needs.",
+      heading: "Chain-Link Options for {city} Properties",
+      content: "Standard chain-link comes in galvanized steel, but for coastal and near-coastal properties in {county} County, vinyl-coated chain-link is the better long-term choice. The coating resists corrosion from salt air — a real factor near the Indian River Lagoon and Atlantic coast. We offer heights from 3 feet to 12 feet and can add privacy slats in a range of colors for a more solid visual barrier. Post caps, tension bars, and gate hardware are selected for performance in {stateAbbr}'s wet, humid environment.",
     },
     {
-      heading: "Proper Installation in {city}'s Sandy Soil",
-      content:
-        "Chain-link is only as solid as its posts. In {stateAbbr}'s sandy, loose soil, shallow posts are the most common reason fences lean and fail early. We set terminal posts — corners, ends, and gates — to proper depth with concrete footings, and space line posts correctly for the fence height. Done right, a chain-link fence in {city} should hold up for decades through summer storm seasons and all.",
+      heading: "Residential and Commercial Installations",
+      content: "Residential chain-link is common for backyard enclosures, pool perimeters, and dog runs throughout {county} County. Commercial applications include construction site perimeters, storage yards, industrial facilities, and school or park enclosures. The installation process is the same regardless of scale — posts set in concrete at proper depth for the soil conditions, fabric tensioned correctly, gates hung plumb and level. {businessName} handles jobs from small residential enclosures to large commercial perimeters.",
     },
     {
-      heading: "Commercial and Agricultural Chain-Link",
-      content:
-        "Chain-link handles commercial perimeters, equipment yards, kennels, and pool enclosures well. For agricultural properties in {county} — cattle operations, equine facilities, and working ranches — it also serves specific purposes where cost per foot matters. We handle commercial and agricultural-scale installations alongside residential work, and the same standards for post depth and tension apply across every job.",
+      heading: "Long-Term Performance in Florida's Climate",
+      content: "Bare galvanized wire will show rust in coastal exposure zones within a few years. Vinyl-coated fabric and powder-coated framework extend the useful life significantly. We use hot-dipped galvanized or aluminum hardware on installations in salt-prone zones to prevent fastener corrosion before it starts. For low-lying properties in {county} County that collect standing water after storms, we account for post placement and footing design to prevent early settling.",
     },
   ],
   gallery: {
-    heading: "Chain-Link Fence Installations in {county}",
+    heading: "Chain-Link Fence Installations in {county} County",
   },
   signsYouNeed: {
-    heading: "Signs You Need a New Chain-Link Fence",
-    intro:
-      "Not every fence problem requires full replacement, but these are clear indicators it's time to call {businessName}.",
+    heading: "Signs Your Chain-Link Fence Needs Attention",
+    intro: "Chain-link is low maintenance, but these are the issues that require prompt action.",
     cards: [
       {
-        heading: "Posts Are Leaning",
-        content:
-          "Leaning posts usually mean the original installation was too shallow, or the concrete footing has deteriorated. Once posts shift, tension on the mesh is compromised and the fence loses its function.",
+        heading: "Visible Rust or Corrosion",
+        content: "Surface rust on galvanized wire is cosmetic at first, but deeper corrosion weakens the fabric and posts. In coastal {county} County, bare wire in salt air can deteriorate significantly within a few years.",
       },
       {
-        heading: "Mesh Is Sagging or Torn",
-        content:
-          "Sagging mesh that pulls away from posts or has torn sections can't be patched effectively long-term. Section replacement or full re-tensioning may be more economical depending on how far the damage has spread.",
+        heading: "Leaning or Sunken Posts",
+        content: "Posts out of plumb signal footing failure — usually from water erosion, soil settling, or vehicle impact. Leaning posts lead to sagging fabric and a compromised security boundary.",
       },
       {
-        heading: "Rust Is Spreading",
-        content:
-          "Surface rust on galvanized fencing is common over time, especially near standing water. When rust starts spreading aggressively through the mesh, the structural integrity of the wire begins to degrade.",
+        heading: "Sagging or Stretched Fabric",
+        content: "Fence fabric that has lost tension and sags between posts can often be retensioned, but extensive sagging across multiple spans typically points to deeper structural issues with the posts or footings.",
       },
       {
         heading: "Storm Damage",
-        content:
-          "{city} gets strong summer storms. Wind-blown debris can bend mesh, collapse sections, or knock gates out of alignment. {businessName} handles post-storm repairs and full section replacements across {county}.",
+        content: "High winds can buckle posts, tear fabric from top rails, or flatten entire sections. After any significant storm, inspect your fence for damage — don't assume it's intact because it's still standing.",
       },
     ],
   },
   process: {
-    heading: "How We Install Your Chain-Link Fence",
-    intro: "Here's what to expect from start to finish when you hire {businessName}.",
+    heading: "How We Install Chain-Link Fencing",
+    intro: "From the first estimate to final walkthrough, here's how a typical project runs.",
     steps: [
       {
-        heading: "On-Site Estimate",
-        content:
-          "We walk the property with you, measure the fence line, note grade changes or obstacles, and confirm specifications — height, gauge, coating, gate locations. You get a written estimate before any commitment.",
+        heading: "Site Assessment and Estimate",
+        content: "We measure the property, evaluate soil and grade, discuss height and material preferences, and provide a written itemized estimate — no vague line items.",
       },
       {
-        heading: "Layout and Post Setting",
-        content:
-          "We mark post locations, dig to the correct depth for your soil conditions, and set all posts in concrete. We allow proper cure time before tensioning the mesh to ensure the posts are solid.",
+        heading: "Permitting and Layout",
+        content: "We handle permit applications for {city} and {county} County as required, then lay out the fence line and mark post locations before any digging starts.",
       },
       {
-        heading: "Mesh Installation and Tensioning",
-        content:
-          "Chain-link mesh is attached to terminal posts and stretched to correct tension. Loose mesh sags; over-tensioned mesh stresses the posts. We dial in the right tension for a fence that stays straight.",
+        heading: "Post Setting and Framework",
+        content: "Posts are set in concrete at the appropriate depth for the soil conditions and fence height. We allow the concrete to cure before attaching rails and fabric.",
       },
       {
-        heading: "Gate Installation and Final Inspection",
-        content:
-          "Gates are hung, aligned, and tested for proper swing and latch function. We do a final walkthrough with you to confirm everything is level, tight, and meets your expectations.",
+        heading: "Fabric, Hardware, and Gates",
+        content: "Fence fabric is rolled out, attached, and tensioned correctly. Gates are hung with heavy-duty hardware and adjusted for smooth operation. We clean the site before leaving.",
       },
     ],
   },
   cta: {
-    heading: "Get a Chain-Link Fence Quote in {city}",
-    content:
-      "{businessName} installs chain-link fencing for residential, commercial, and agricultural properties throughout {county}. Call {phone} or fill out the form for a free estimate.",
-    ctaText: "Request Your Free Estimate",
+    heading: "Get a Chain-Link Fence Estimate in {city}",
+    content: "Call {businessName} at {phone} or fill out the form for a free on-site estimate. We serve all of {county} County.",
+    ctaText: "Request a Free Estimate",
   },
-  closing:
-    "From small residential yards to large commercial perimeters, {businessName} delivers chain-link installations that hold up in {city}'s climate and soil conditions.",
+  closing: "{businessName} installs chain-link fencing for homes and businesses throughout {city} and {county} County, {stateAbbr}. Call {phone} to schedule your free estimate.",
 };
 export default chainLinkFenceContent;

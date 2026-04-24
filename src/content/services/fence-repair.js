@@ -1,99 +1,83 @@
 export const fenceRepairContent = {
   seo: {
     title: "Fence Repair in {city}, {stateAbbr} | {businessName}",
-    description:
-      "Fence repair services in {city} and {county}. Storm damage, leaning posts, broken boards, and all fence types. Call {phone} for a fast repair estimate.",
+    description: "Professional fence repair in {city} and {county} County, {stateAbbr}. Storm damage, leaning posts, broken boards, and all fence types. Call {phone} for a fast assessment.",
   },
   hero: {
     heading: "Fence Repair in {city}, {stateAbbr}",
-    subtitle:
-      "Fast, reliable fence repair for storm damage, leaning posts, broken boards, and worn hardware — all fence types, across {county}.",
-    ctaText: "Get a Repair Estimate",
+    subtitle: "Storm damage, rotted posts, broken boards, sagging gates — we diagnose what's failing and fix it without pushing replacement when repair is the right call.",
+    ctaText: "Schedule a Repair Assessment",
   },
   intro: {
-    formHeading: "Request a Fence Repair Estimate",
-    content:
-      "Not every fence problem requires full replacement — and any contractor who tells you otherwise without assessing the damage isn't giving you a straight answer. {businessName} handles fence repairs across {county} for all fence types: wood, vinyl, chain-link, wrought iron, metal, and agricultural wire fencing. We'll tell you honestly whether repair or replacement is the right call, and give you a fair price either way.",
+    formHeading: "Request a Fence Repair Assessment",
+    content: "A fence that needs repair doesn't always need replacement. {businessName} handles fence repairs for homeowners and businesses throughout {city} and {county} County — wood posts rotted at the base, leaning sections from storm pressure, cracked vinyl panels, rusted chain-link, bent gate hardware, and damaged ornamental iron. We assess what's actually failing before recommending anything, and we give you a repair estimate that's honest about what it will take to restore the fence to proper function.",
   },
   sections: [
     {
-      heading: "Storm Damage Repairs in {county}",
-      content:
-        "Hurricane season runs June through November in {stateAbbr}, and the summer storm pattern in {city} means strong winds are a regular occurrence even outside named storms. Fence sections get blown down, posts get knocked sideways, and panels get impacted by debris multiple times a season for many property owners. {businessName} handles post-storm fence repair across {county} — section-by-section repairs, full panel replacements, and gate realignment. After a storm, call us for an assessment before assuming full replacement is needed.",
+      heading: "Storm Damage Repair on the {region}",
+      content: "Hurricane season runs June through November in {county} County, and tropical weather often brings the wind gusts that test every fence on the Space Coast. Common storm damage includes posts leaning from wind pressure, sections downed by fallen branches, torn chain-link fabric, snapped boards, and gate frames that have racked out of square. After a significant storm event, fence damage is widespread and repair contractors get booked quickly. {businessName} assesses storm damage promptly and prioritizes repairs based on security needs — a downed section is a higher priority than cosmetic damage.",
     },
     {
-      heading: "Post Replacement and Foundation Repairs",
-      content:
-        "Leaning or rotting posts are the most common structural fence failure we repair. The cause is almost always one of two things: insufficient post depth at the original installation, or wood post rot at ground level after years of exposure to {stateAbbr}'s moisture. Post replacement can often be done without disturbing the rest of the fence run — we excavate the existing post, reset a new one in concrete at the correct depth, and reattach the rails and boards. It's a targeted fix that extends the life of an otherwise sound fence.",
+      heading: "Post Replacement Without Full Fence Removal",
+      content: "The most common structural repair we do is individual post replacement. A rotted wood post or a cracked concrete footing doesn't mean the entire fence needs to come out. We remove and replace individual posts while keeping the surrounding fence sections in place — excavating the failed post, setting a new one in fresh concrete, and reattaching rails and boards. This approach works for chain-link and ornamental iron posts as well as wood. A few targeted post replacements often extend a fence's useful life by several more years.",
     },
     {
-      heading: "Repairs for All Fence Materials",
-      content:
-        "Wood boards split, vinyl panels crack, chain-link mesh sags, and iron fencing corrodes — every material has its failure modes. {businessName} repairs all of them. For wood fencing, we replace individual boards, rails, and posts as needed. For vinyl, we source matching panels and hardware. For chain-link, we repair mesh sections, replace bent posts, and re-tension loose runs. For iron and metal fencing, we address corrosion, replace bent sections, and restore gate function. The goal in every case is to extend the fence's service life.",
+      heading: "Gate Repairs and Hardware Replacement",
+      content: "Sagging gates are one of the most common repairs we see throughout {county} County. A gate that drags or won't latch is usually a hinge problem, a post movement problem, or both. We diagnose which before starting work. Hinge wear is often addressable with new hardware without replacing the gate frame. If the gate has racked out of square from years of use or wind loading, the frame may need to be rebuilt. We also replace worn latches, locks, and automated gate operators on residential and commercial installations.",
     },
   ],
   gallery: {
-    heading: "Fence Repairs Across {city} and {county}",
+    heading: "Fence Repair Work in {county} County",
   },
   signsYouNeed: {
-    heading: "When Your Fence Needs Repair",
-    intro: "These are the signs your fence needs attention before the problem gets worse — or more expensive.",
+    heading: "Signs Your Fence Needs Repair",
+    intro: "Some fence damage is obvious, some isn't. Here's what to watch for after storms and during routine checks.",
     cards: [
       {
-        heading: "Storm Knocked Over a Section",
-        content:
-          "A section blown down in a storm doesn't mean the whole fence is gone. Often the posts on either side of the downed section are still solid and the repair is a matter of resetting posts and replacing the damaged panels or boards.",
+        heading: "Posts Out of Plumb",
+        content: "Posts leaning even slightly indicate footing failure or rot below grade. A leaning post will worsen over time and eventually cause the fence section to fail completely — often at the worst possible moment.",
       },
       {
-        heading: "Posts Are Leaning",
-        content:
-          "Leaning posts put stress on the surrounding fence and will eventually pull the section down. The sooner you address a leaning post, the less collateral damage to rails, boards, and adjacent sections.",
+        heading: "Boards or Fabric Pulling Away",
+        content: "Wood boards pulling away from rails, or chain-link fabric that's unclipped from posts and top rail, compromise security and appearance and allow further deterioration to accelerate.",
       },
       {
-        heading: "Gate Won't Open or Latch Properly",
-        content:
-          "Gates that sag, drag on the ground, or won't latch are often a hinge or post alignment issue rather than a gate replacement issue. {businessName} diagnoses and repairs gate problems as a standalone service.",
+        heading: "Gate That Won't Latch",
+        content: "A gate that doesn't close and latch properly is a security and safety concern. It also places stress on hinge posts, which are often the most loaded points in the entire fence system.",
       },
       {
-        heading: "Visible Rot, Rust, or Cracking",
-        content:
-          "Decay in wood, rust on metal, and cracking in vinyl are all progressive — they spread. Catching and repairing these issues early is almost always less expensive than waiting until structural integrity is compromised.",
+        heading: "Rust Breakthrough or Soft Wood",
+        content: "Rust bleeding through powder coating on metal fences, or soft and spongy wood at post bases and board ends, are early warnings of structural failure. Both are easier and less expensive to address before they compound.",
       },
     ],
   },
   process: {
-    heading: "Our Fence Repair Process",
-    intro: "Here's how {businessName} handles fence repair jobs from first call to finished work.",
+    heading: "How Fence Repair Works",
+    intro: "We approach every repair job with a diagnosis-first mindset.",
     steps: [
       {
-        heading: "Assessment and Honest Diagnosis",
-        content:
-          "We come to your property and assess the actual extent of the damage or wear. We'll tell you what needs repair, what can be left alone, and whether any sections have deteriorated enough that repair versus replacement is worth a real conversation.",
+        heading: "Assessment and Diagnosis",
+        content: "We come to the property, assess the fence condition, identify what's actually failing, and determine whether targeted repair or partial replacement is the right path.",
       },
       {
-        heading: "Written Estimate",
-        content:
-          "You get a clear estimate before any work starts. Repair estimates cover materials and labor for the specific work needed — no padding the scope to inflate the ticket.",
+        heading: "Written Repair Estimate",
+        content: "You receive a written estimate that describes exactly what will be done — what gets replaced, what gets repaired, and what materials will be used. No vague line items.",
       },
       {
-        heading: "Repair Work",
-        content:
-          "We complete the repair using materials that match the existing fence wherever possible. Post replacements are set to the correct depth. Boards, panels, and hardware are matched to the existing fence for a clean, consistent result.",
+        heading: "Targeted Repairs",
+        content: "We perform the repair work with minimal disruption to the surrounding fence. Post replacements, board swaps, gate rehang, hardware replacement — each repair is done to last.",
       },
       {
         heading: "Final Inspection",
-        content:
-          "We walk the repaired section with you before we leave. If anything wasn't addressed or needs follow-up, we tell you directly — no unanswered questions after the crew drives off.",
+        content: "We test gates, check post plumb, verify board attachment, and walk the repaired sections with you before closing out the job. No questions left open.",
       },
     ],
   },
   cta: {
-    heading: "Need Fence Repair in {city}?",
-    content:
-      "Call {businessName} at {phone} for a fast assessment and honest repair estimate. We serve all of {county} and surrounding areas.",
-    ctaText: "Request a Repair Estimate",
+    heading: "Schedule a Fence Repair Assessment in {city}",
+    content: "Call {businessName} at {phone} to schedule a repair assessment anywhere in {county} County. We'll come out, look at what's failing, and give you an honest quote.",
+    ctaText: "Request an Assessment",
   },
-  closing:
-    "{businessName} handles fence repairs throughout {county} — all materials, all fence types, and straight talk about whether repair or replacement is the right call.",
+  closing: "{businessName} handles fence repairs for all fence types throughout {city} and {county} County, {stateAbbr}. Call {phone} to schedule your assessment.",
 };
 export default fenceRepairContent;

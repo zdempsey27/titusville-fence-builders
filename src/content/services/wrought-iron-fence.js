@@ -1,99 +1,83 @@
 export const wroughtIronFenceContent = {
   seo: {
     title: "Wrought Iron Fence Installation in {city}, {stateAbbr} | {businessName}",
-    description:
-      "Ornamental wrought iron fencing for homes and businesses in {city}, {stateAbbr}. Custom designs, powder-coat finishes built for Florida's humidity. Call {phone}.",
+    description: "Ornamental iron fencing and custom gates in {city} and {county} County, {stateAbbr}. Powder-coated finishes built for Florida's coastal environment. Call {phone}.",
   },
   hero: {
     heading: "Wrought Iron Fence Installation in {city}, {stateAbbr}",
-    subtitle:
-      "Decorative wrought iron fencing that combines serious security with lasting curb appeal — powder-coat finishes designed to hold up in Florida's humidity.",
+    subtitle: "Ornamental iron fencing and custom gates that combine real security with curb appeal — powder-coated to resist the coastal rust common in {county} County.",
     ctaText: "Get a Free Estimate",
   },
   intro: {
-    formHeading: "Request a Wrought Iron Fence Quote",
-    content:
-      "Wrought iron fencing is the right choice when you want a fence that does two things at once: secures your property and improves the look of it. In {city}, where lakefront homes, historic neighborhoods, and estate-style properties share the landscape, ornamental iron has a long track record of adding real value while providing a durable perimeter. {businessName} installs wrought iron fencing and custom gates for residential and commercial properties throughout {county}.",
+    formHeading: "Free Wrought Iron Fence Estimate",
+    content: "Ornamental iron fencing combines visual appeal with genuine security — the two don't have to be opposites. {businessName} installs wrought iron and tubular steel fencing for residential properties, pool enclosures, commercial entrances, and custom gate installations throughout {city} and {county} County. Powder-coated finishes protect against the coastal rust that eats through unfinished iron quickly in {stateAbbr}'s salt-air environment, giving you fencing that holds its look for years without constant upkeep.",
   },
   sections: [
     {
-      heading: "Ornamental Iron Styles and Custom Work",
-      content:
-        "Standard wrought iron panel styles with flat tops or spear-tip finials are what most residential customers choose — classic, clean, and functional. For customers who want something specific, we offer custom fabrication options including adjustable panel heights, decorative scrollwork, and matching gate designs. Whether you're fencing a front yard in a Kenilworth-area neighborhood or installing a security perimeter around a commercial property, we can match the ironwork to the architecture and purpose.",
+      heading: "Iron Fencing in a Coastal Salt-Air Environment",
+      content: "The {region}'s proximity to the Indian River Lagoon and the Atlantic creates a salt-air environment that accelerates corrosion on bare metal. This is the critical factor when choosing ironwork for properties in {city} and surrounding {county} County communities. High-quality powder coating — applied electrostatically and cured at high temperature — creates a barrier that resists salt, UV, and moisture far better than standard paint. We use properly coated materials and recommend inspecting for chips every few years, particularly on sections exposed to prevailing ocean breezes.",
     },
     {
-      heading: "Powder-Coat Finishing for Florida's Climate",
-      content:
-        "Rust is the real enemy of any iron fence in Florida's high-humidity environment. Powder-coat finishing is the standard for wrought iron in this climate — it bonds to the metal and creates a sealed barrier against moisture that traditional paint can't match. We use powder-coat finishes in traditional black and can accommodate other colors. Regular maintenance — inspecting for chips and touching up as needed — extends the coating life and keeps rust from gaining a foothold.",
+      heading: "Custom Gates and Entry Systems",
+      content: "Many of our iron fence projects include custom entry gates for driveways, pedestrian entries, and pool areas. A properly built iron gate requires heavy-duty hinges, a welded frame robust enough to hold its shape without sagging, and latch hardware designed for outdoor exposure. We install swing gates and can incorporate automated opener systems for driveway applications. Pool safety gates meet {stateAbbr}'s pool barrier requirements for self-closing and self-latching hardware — a code requirement in {county} County.",
     },
     {
-      heading: "Gates and Access Points",
-      content:
-        "An ornamental iron fence is often chosen specifically for the gate installation. Single swing, double swing, and sliding gate configurations are available, and we install both manual and automated gate hardware. For commercial properties or homes where vehicle access control matters, an automated gate paired with iron fencing is one of the more practical and attractive perimeter setups. We handle the full installation from fence panels through gate hardware and operators.",
+      heading: "Residential and Commercial Applications",
+      content: "Residential iron fencing in {city} is common along front property lines where homeowners want definition and curb appeal without blocking sightlines completely. Pool enclosures and decorative courtyard borders are other frequent applications. On the commercial side, iron suits business entrance gates, property perimeter fencing where security matters without the visual weight of solid panels, and decorative fencing along commercial frontages in high-visibility locations. {businessName} handles both the installation and any coordination with fabricators.",
     },
   ],
   gallery: {
-    heading: "Wrought Iron Fence Installations in {city}, {stateAbbr}",
+    heading: "Ornamental Iron Projects in {county} County",
   },
   signsYouNeed: {
-    heading: "When to Call {businessName} About Iron Fencing",
-    intro: "Here are the clearest signs your current iron fence needs attention — or it's time to install one.",
+    heading: "Signs Your Iron Fence Needs Attention",
+    intro: "Iron fences are built to last, but the coastal Florida environment creates specific vulnerabilities.",
     cards: [
       {
-        heading: "Surface Rust Is Spreading",
-        content:
-          "A few rust spots on older iron fencing can be sanded and treated. When rust has spread significantly through the powder coat and is starting to pit the underlying metal, repair becomes less economical than replacement.",
+        heading: "Surface Rust or Bubbling Coating",
+        content: "When powder coating chips or wears through, bare iron is exposed to salt air. Rust can develop quickly at those spots in {county} County's coastal environment. Address it before it spreads under the coating.",
       },
       {
-        heading: "Sections Are Bent or Damaged",
-        content:
-          "Vehicle impacts, storm debris, or failed gate hardware can bend iron panels and posts. Bent sections compromise the fence line visually and structurally — and once iron is significantly bent, straightening it cleanly is rarely possible.",
+        heading: "Sagging or Misaligned Gates",
+        content: "Gates that drag on the ground or no longer latch correctly usually have hinge wear or post movement. A sagging gate puts increasing stress on the post and frame if left unaddressed.",
       },
       {
-        heading: "Gate Hardware Is Failing",
-        content:
-          "Sagging gates that drag the ground, latches that won't catch, and hinges that have shifted out of alignment are common issues as iron fences age. Gate hardware replacement is often a cost-effective fix.",
+        heading: "Loose or Damaged Pickets",
+        content: "Pickets bent by impact or worked loose at the weld points are both a security concern and a visual issue. Individual picket repairs are usually straightforward and cost-effective.",
       },
       {
-        heading: "You're Building or Renovating",
-        content:
-          "A new home, a renovation, or a landscaping overhaul is a natural point to add an iron fence that complements the property. {businessName} can coordinate with landscapers and contractors to time the installation correctly.",
+        heading: "Post Movement",
+        content: "Posts that have shifted out of plumb need to be reset. Movement often signals footing failure from soil erosion, flooding, or impact — the sooner it's addressed, the less secondary damage results.",
       },
     ],
   },
   process: {
-    heading: "Our Iron Fence Installation Process",
-    intro: "Here's what working with {businessName} on a wrought iron fence looks like.",
+    heading: "Wrought Iron Fence Installation Process",
+    intro: "From consultation to installation, here's what the process looks like.",
     steps: [
       {
-        heading: "Design and Estimate",
-        content:
-          "We start with a property walk to measure the fence line, discuss panel styles and gate configurations, and confirm post locations. You'll receive a written estimate with a clear scope of work.",
+        heading: "Consultation and Design",
+        content: "We meet at the property to discuss style, height, and functional requirements — panel designs, picket spacing, gate placement, and coating options.",
       },
       {
-        heading: "Material Fabrication and Delivery",
-        content:
-          "Panels are fabricated to your specifications and powder-coated before delivery to the job site. Lead times vary based on the complexity of the order and any custom elements.",
+        heading: "Measurement and Estimate",
+        content: "Precise measurements are taken for panel counts and gate widths. You receive a written estimate with materials and labor specified, including any lead time for custom fabrication.",
       },
       {
-        heading: "Post Setting and Panel Installation",
-        content:
-          "Posts are set in concrete at proper depth — especially important in {city}'s sandy soil. Once posts are cured, panels are attached and aligned to create a straight, consistent fence line.",
+        heading: "Post Setting",
+        content: "Posts are set in concrete with proper depth for the fence height. We allow full cure time before hanging panels and gates to ensure everything stays plumb.",
       },
       {
-        heading: "Gate Installation and Walkthrough",
-        content:
-          "Gates are hung, hardware is adjusted for proper swing and latch, and everything is tested before we call the job complete. We walk the finished installation with you and address any questions.",
+        heading: "Panel and Gate Installation",
+        content: "Panels are attached, leveled, and secured. Gates are hung with heavy-duty hardware, adjusted for smooth operation, and tested before we leave. Site cleanup is part of every job.",
       },
     ],
   },
   cta: {
-    heading: "Get a Quote on Wrought Iron Fencing in {city}",
-    content:
-      "Contact {businessName} for a free estimate on ornamental iron fencing and custom gates in {city} and throughout {county}. Call {phone} or submit the form.",
-    ctaText: "Request Your Free Estimate",
+    heading: "Iron Fence Estimates in {city}",
+    content: "Call {businessName} at {phone} or fill out the form for a free on-site estimate on wrought iron fencing in {city} or anywhere in {county} County.",
+    ctaText: "Get a Free Estimate",
   },
-  closing:
-    "{businessName} installs wrought iron fencing built to hold up in {stateAbbr}'s climate and deliver the curb appeal and security our customers are looking for.",
+  closing: "{businessName} installs ornamental iron fencing and gates for homes and businesses in {city} and throughout {county} County, {stateAbbr}. Call {phone} today.",
 };
 export default wroughtIronFenceContent;

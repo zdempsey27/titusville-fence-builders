@@ -6,7 +6,7 @@ import { processContent } from '../utils/content.js';
 
 const content = processContent(contactContent);
 const { businessName, phone, location, forms, niche, businessHours, colors, images } = siteConfig;
-const { city, stateAbbr } = location;
+const { city, stateAbbr, region } = location;
 const overlayColor = colors.overlay;
 ---
 
@@ -55,7 +55,7 @@ const overlayColor = colors.overlay;
               <div class="info-icon">📍</div>
               <div class="info-text">
                 <h3>{content.contactInfo.addressLabel}</h3>
-                <p>{city}, {stateAbbr} & Permian Basin</p>
+                <p>{city}, {stateAbbr} & {region}</p>
               </div>
             </div>
             

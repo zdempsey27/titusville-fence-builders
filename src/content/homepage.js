@@ -1,166 +1,139 @@
 export const homepageContent = {
   hero: {
-    ctaText: "Request Your Free Estimate",
+    ctaText: "Get Your Free Estimate",
   },
   intro: {
-    heading: "Fence Installation & Repair in Sebring, FL",
+    heading: "Fence Installation & Repair in Titusville, FL",
     paragraphs: [
-      "Sebring Fence Builders installs and repairs fences for homeowners, farms, and businesses across Highlands County and the surrounding Florida Heartland. From vinyl privacy fences in Sun 'n Lake to cattle fencing on rural properties near Lake Istokpoga, we handle the full range of residential, agricultural, and commercial work.",
-      "Florida's heat, humidity, and summer storm season put real stress on fences. We build with that in mind — the right post depth for sandy soil, materials rated for subtropical conditions, and construction methods that hold up through hurricane season and beyond.",
+      "Titusville Fence Builders installs and repairs fences for homeowners, agricultural properties, and businesses across Brevard County. Whether you need a privacy fence in a residential neighborhood or a security perimeter for a commercial site, we handle the project from post-setting through final inspection.",
+      "The Space Coast has specific demands on fencing — salt air off the Indian River Lagoon, sandy soil in much of North Brevard, and the heavy storm season that arrives every summer. We use materials and installation methods built for what Florida actually does to a fence.",
     ],
     formHeading: "Get Your Free Estimate",
   },
   serviceCards: {
     "chain-link-fence": {
-      description:
-        "Affordable, durable chain-link fencing for residential yards, commercial properties, and agricultural applications. Multiple heights and finishes, with options for privacy slats and coated wire.",
+      description: "Durable chain-link fencing for residential lots, commercial sites, and utility areas. Available in multiple heights with privacy slat options and vinyl-coated finishes that hold up against salt air and coastal humidity.",
       ctaText: "Learn More",
     },
     "vinyl-fence": {
-      description:
-        "Low-maintenance vinyl fencing that holds up to Florida's heat and humidity without warping, rotting, or fading. Privacy, picket, and semi-privacy styles available.",
+      description: "Low-maintenance vinyl that won't rot, warp, or fade in Florida's heat. Privacy, semi-privacy, and picket styles in colors that suit the Space Coast's residential aesthetic — no painting, no sealing, no ongoing upkeep.",
       ctaText: "Learn More",
     },
     "wood-fence": {
-      description:
-        "Classic wood fencing — board-on-board privacy, picket, and split-rail styles — built with quality pressure-treated lumber and techniques that extend lifespan in Florida's climate.",
+      description: "Classic wood fencing built with pressure-treated lumber and proper post depth for Brevard County conditions. Privacy, board-on-board, picket, and split-rail styles for residential and rural properties.",
       ctaText: "Learn More",
     },
     "wrought-iron-fence": {
-      description:
-        "Decorative wrought iron fencing with powder-coat finishes that resist rust in Florida's humidity. Custom ornamental designs and gates for residential and commercial properties.",
+      description: "Ornamental iron fencing and custom gates with powder-coated finishes that resist coastal rust. Combines curb appeal with real security for homes and businesses throughout the county.",
       ctaText: "Learn More",
     },
     "metal-fence": {
-      description:
-        "Aluminum and steel fencing options for modern residential and commercial applications. Durable, low-maintenance, and suited to both aesthetic and industrial uses.",
+      description: "Aluminum and steel panel fencing for homeowners and commercial properties wanting a clean, modern look. Corrosion-resistant options well suited to the coastal Florida environment.",
       ctaText: "Learn More",
     },
     "farm-ranch-fence": {
-      description:
-        "Agricultural fencing for cattle ranches, horse properties, and rural land in Highlands County. Barbed wire, field fence, no-climb horse fence, and pipe and rail for working operations.",
+      description: "Agricultural fencing for rural properties in North Brevard — pipe rail, no-climb horse fence, high-tensile wire, and livestock corrals built for the working conditions of Mims, Scottsmoor, and Oak Hill.",
       ctaText: "Learn More",
     },
     "fence-repair": {
-      description:
-        "Fast repairs for storm-damaged fences, leaning posts, broken boards, and worn hardware. We fix all fence types honestly — full replacement is often not necessary.",
+      description: "Storm damage, leaning posts, broken boards, sagging gates — we assess what's failing and fix it. We won't push full replacement when repair is the right call.",
       ctaText: "Learn More",
     },
     "commercial-fencing": {
-      description:
-        "Security perimeters, access control, and durable fencing for businesses, industrial sites, and multi-family properties throughout Sebring and Highlands County.",
+      description: "Security perimeters, access control, and durable fencing for businesses and industrial sites throughout Brevard County. Chain-link, ornamental, and high-security options for commercial use.",
       ctaText: "Learn More",
     },
   },
   about: {
-    heading: "Highlands County's Local Fence Contractor",
-    content:
-      "Sebring Fence Builders is a locally owned operation serving Sebring, Avon Park, Lake Placid, and the surrounding Highlands County communities. We handle residential, agricultural, and commercial fencing — built to last in Florida's demanding climate. Every project gets a straight estimate, a reliable crew, and workmanship we stand behind.",
+    heading: "Titusville's Fence Contractor",
+    content: "Titusville Fence Builders is a locally operated fencing company serving Brevard County from Scottsmoor to Cocoa. Our focus is straightforward: use quality materials, install them correctly, and show up on time. We handle everything from small residential privacy jobs near the Indian River to large commercial perimeter systems. When you call us, you're working with a contractor who knows this county's soil conditions, permit requirements, and what actually holds up in the Space Coast climate.",
     ctaText: "About Us",
   },
   whyChooseUs: {
-    heading: "Why Sebring Chooses Us",
-    intro:
-      "We focus on straightforward work done right — no overselling, no surprises on the invoice, and no cutting corners on post depth or materials.",
+    heading: "Why Titusville Homeowners Work With Us",
+    intro: "There are several fence companies in Brevard County. Here's what makes the difference in our work.",
     cards: [
       {
-        heading: "Built for Florida",
-        content:
-          "Sandy soil, high humidity, and hurricane-season storms require specific construction practices. We set posts to the right depth and use materials that hold up in subtropical conditions year after year.",
+        heading: "Local Knowledge",
+        content: "We know Brevard County's soil conditions, building codes, and HOA requirements. Sandy lots near the lagoon, clay-heavy properties inland, low-lying areas prone to flooding — we set posts the right way for your specific ground.",
       },
       {
-        heading: "Honest Pricing",
-        content:
-          "You get a clear estimate before any work starts. What we quote is what you pay — no change orders for things we should have accounted for during the walk-through.",
+        heading: "Built for the Coast",
+        content: "Salt air, UV exposure, and hurricane-season winds put real stress on fencing. We select materials rated for coastal conditions and install them with hardware that doesn't corrode and footings that hold.",
       },
       {
-        heading: "Locally Owned",
-        content:
-          "We're based in Sebring, not dispatched from a regional office. When you call, you're talking to someone who knows this area and stands behind the work personally.",
+        heading: "Straight Quotes",
+        content: "Your estimate is itemized and clear before any work starts. If something changes on-site, you hear about it before we proceed — not after we've finished and written the invoice.",
       },
       {
-        heading: "All Fence Types",
-        content:
-          "From vinyl privacy fences in residential neighborhoods to cattle fencing on working ranches, we install and repair the full range of fence materials and styles.",
+        heading: "Full Service",
+        content: "We handle permits, layout, installation, and cleanup. The fence is standing and the yard is clean before we leave. No subcontracting the work out to someone else.",
       },
     ],
   },
   gallery: {
-    heading: "Our Work in Highlands County",
+    heading: "Our Work in Brevard County",
   },
   perks: {
-    heading: "What You Can Expect",
-    intro: "Every job — from a small repair to a full commercial installation — runs the same way.",
+    heading: "What to Expect Working With Us",
+    intro: "Every project we take on follows the same standard. These aren't policies — it's just how we work.",
     cards: [
       {
-        heading: "Free Estimates",
-        content:
-          "We come to your property, assess what's needed, and give you a written estimate at no charge.",
+        heading: "Free On-Site Estimates",
+        content: "We come to the property, walk the fence line, and provide a written estimate at no charge. No pressure, no expiring-discount tactics.",
       },
       {
-        heading: "On-Time Crews",
-        content:
-          "We schedule a start date and stick to it. If something comes up, we communicate ahead of time — not after you've waited all morning.",
+        heading: "Licensed & Insured",
+        content: "We carry the proper licensing and liability coverage for Brevard County fence installation. You're protected throughout the project.",
       },
       {
-        heading: "Clean Job Sites",
-        content:
-          "We haul out what we bring in. Old fence material, packaging, and job-site debris get removed when we're done.",
+        heading: "Permit Assistance",
+        content: "Most Titusville and Brevard County fence projects require a permit. We handle the application and know what the local inspectors expect.",
       },
       {
-        heading: "Post-Install Walkthrough",
-        content:
-          "Before we leave, we walk the finished fence with you. If anything needs adjustment, we handle it on the spot.",
+        heading: "Labor Warranty",
+        content: "Our installation work is backed by a labor warranty. We stand behind the post-setting, panel hanging, and gate hardware we put in.",
       },
     ],
   },
   faq: {
-    heading: "Common Questions",
-    intro:
-      "Here are the questions we hear most from customers in Sebring and Highlands County.",
+    heading: "Common Questions About Fence Installation in Titusville",
+    intro: "These are the questions we hear most often from Brevard County homeowners before starting a fence project.",
     questions: [
       {
-        question: "Do you pull permits for fence installations in Sebring?",
-        answer:
-          "Permit requirements vary by project type and Highlands County zoning. We'll let you know during the estimate whether your project requires a permit and can assist with the application process.",
+        question: "Do I need a permit to install a fence in Titusville?",
+        answer: "Most residential fence installations in Titusville require a permit through Brevard County. Height, location relative to property lines, and material type all affect the requirements. We handle the permit application as part of every job.",
       },
       {
-        question: "How deep do you set fence posts in Florida's sandy soil?",
-        answer:
-          "Post depth depends on fence height and material, but we typically set posts deeper than standard guidelines to account for Florida's loose, sandy soil. Proper depth is the single biggest factor in long-term fence stability.",
+        question: "How long does fence installation take?",
+        answer: "A standard residential fence of 150 to 200 linear feet typically takes one to two days once the permit is in hand and materials are on site. Larger commercial or agricultural projects vary based on scope.",
       },
       {
-        question: "What fence material holds up best in Sebring's climate?",
-        answer:
-          "Vinyl and aluminum require the least maintenance in Florida's humidity and UV exposure. Wood and chain-link perform well too with the right treatments and coatings. We'll recommend what makes sense for your situation and budget.",
+        question: "What fence material holds up best in Florida's coastal climate?",
+        answer: "Vinyl and aluminum perform well against humidity and salt air with minimal maintenance. Vinyl-coated chain-link outlasts bare galvanized in coastal zones. Pressure-treated wood is solid with periodic sealing. We'll recommend what fits your property and budget.",
       },
       {
-        question: "Do you repair hurricane or storm-damaged fences?",
-        answer:
-          "Yes. Storm damage is one of the most common repair jobs we handle. After a storm, we'll assess whether sections need repair or full replacement — and we're straightforward about what's actually necessary versus what can be saved.",
+        question: "How deep do you set fence posts in Titusville?",
+        answer: "We follow the rule of setting posts one-third their total length into the ground with concrete footings. Sandy soil in parts of North Brevard can require deeper footings for adequate stability — we assess each site before starting.",
       },
       {
-        question: "How long does a fence installation typically take?",
-        answer:
-          "Most residential installations take one to two days. Larger agricultural or commercial projects may run longer depending on acreage and fence type. We'll give you a realistic timeline during the estimate.",
+        question: "Can you repair a fence instead of replacing it?",
+        answer: "Often, yes. Rotted posts, damaged boards, leaning sections, and broken gate hardware are frequently repairable without a full tear-out. We evaluate what's actually failing before recommending either path.",
       },
       {
-        question: "Do you install farm and ranch fencing in Highlands County?",
-        answer:
-          "Yes — a significant portion of our work is agricultural. We install barbed wire, field fence, no-climb horse fence, and pipe and rail for cattle operations and horse properties across Highlands County and into neighboring counties.",
+        question: "Do you work in HOA communities?",
+        answer: "Yes. We're familiar with the HOA fence guidelines common in Titusville and surrounding Brevard County neighborhoods. We work within approved materials and styles for your community.",
       },
       {
-        question: "What areas do you serve?",
-        answer:
-          "Our primary service area covers Sebring, Avon Park, Lake Placid, Frostproof, Wauchula, Arcadia, Okeechobee, Lake Wales, and Fort Meade. We also take on projects in surrounding areas — give us a call to confirm.",
+        question: "What areas do you serve besides Titusville?",
+        answer: "We serve all of North and Central Brevard County including Mims, Port St. John, Cocoa, Rockledge, Merritt Island, Cape Canaveral, Oak Hill, and Scottsmoor.",
       },
     ],
   },
   cta: {
-    heading: "Ready for a New Fence?",
-    content:
-      "Get in touch with Sebring Fence Builders for a free, no-obligation estimate on your residential, agricultural, or commercial fencing project.",
-    ctaText: "Request Your Free Estimate",
+    heading: "Ready to Get Your Fence Installed?",
+    content: "Call us or fill out the form for a free estimate on your fence project in Titusville or anywhere in Brevard County. We'll come out, measure the property, and give you a clear written quote.",
+    ctaText: "Request a Free Estimate",
   },
 };
 export default homepageContent;

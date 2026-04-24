@@ -1,99 +1,83 @@
 export const vinylFenceContent = {
   seo: {
     title: "Vinyl Fence Installation in {city}, {stateAbbr} | {businessName}",
-    description:
-      "Vinyl fence installation in {city}, {stateAbbr}. Privacy, picket, and semi-privacy styles built for Florida's climate. Call {phone} for a free estimate.",
+    description: "Vinyl fence installation in {city} and {county} County, {stateAbbr}. Privacy, picket, and semi-privacy styles built for Florida's coastal climate. Call {phone}.",
   },
   hero: {
     heading: "Vinyl Fence Installation in {city}, {stateAbbr}",
-    subtitle:
-      "Low-maintenance vinyl fencing that holds up to {stateAbbr}'s heat, humidity, and summer storms without warping, rotting, or fading.",
+    subtitle: "Durable, low-maintenance fencing that holds its look through Florida's heat, humidity, and storm season without warping, rotting, or corroding.",
     ctaText: "Get a Free Estimate",
   },
   intro: {
-    formHeading: "Request a Vinyl Fence Quote",
-    content:
-      "Vinyl fencing has become a top choice for homeowners in {city} and across {county} — and for good reasons specific to this climate. It doesn't absorb moisture, won't rot or warp in the humidity, and the UV-stabilized material resists the fading that turns cheaper options chalky and gray within a few years. {businessName} installs vinyl privacy fences, picket fences, and semi-privacy styles for residential properties throughout the {region}.",
+    formHeading: "Free Vinyl Fence Estimate",
+    content: "Vinyl fencing performs well in {stateAbbr}'s climate because it doesn't absorb moisture, rot, or corrode the way wood and metal can in high-humidity coastal environments. For homeowners in {city} and across {county} County, that means a fence that looks good and stays structurally sound without the ongoing maintenance that other materials demand. {businessName} installs vinyl privacy fences, semi-privacy styles, picket fences, and decorative panels in a range of colors and finishes to match your home's exterior.",
   },
   sections: [
     {
-      heading: "Privacy Fencing for {city} Neighborhoods",
-      content:
-        "Full-privacy vinyl panels are the most common style we install in residential neighborhoods across {county}. The solid-panel construction blocks sightlines from the street and neighboring properties while creating a clean, uniform look. Unlike wood privacy fences, vinyl doesn't require staining, sealing, or repainting — it stays looking clean year after year. Sun 'n Lake and other planned communities in Sebring often have HOA guidelines on fence style and color; we work within those requirements regularly.",
+      heading: "Why Vinyl Works on the {region}",
+      content: "Properties along the {region} see a combination of high UV exposure, saltwater air from the Indian River and the Atlantic, and repeated heavy rainfall through the wet season. Wood fencing in these conditions requires regular sealing and often shows rot or warping within a few years without maintenance. Metal develops rust without consistent coating upkeep. Vinyl bypasses most of these issues — it's UV-stabilized, non-porous, and won't corrode in salty air. Most of the time, a garden hose is all it takes to keep it clean.",
     },
     {
-      heading: "Styles and Colors Available",
-      content:
-        "Beyond standard white privacy fencing, we offer semi-privacy panels for a balance of screening and airflow, picket styles for front yards and garden areas, and lattice-top options that add detail without full enclosure. Vinyl is available in white, tan, and wood-tone finishes that mimic painted wood without the upkeep. We'll walk you through what's available and what makes sense for your property and neighborhood requirements.",
+      heading: "Vinyl Styles for {city} Properties",
+      content: "Privacy vinyl — solid panels 6 feet high — is the most common installation we do for residential lots in {county} County. Semi-privacy styles leave small gaps between boards for airflow while limiting sightlines. Picket styles work well along front yards where you want a defined boundary without a solid barrier. Post caps, routed rails, and lattice accents can be added for a more finished appearance. We carry standard white and several earth-tone colors that hold their appearance without fading under {stateAbbr}'s sun.",
     },
     {
-      heading: "Florida-Grade Material That Lasts",
-      content:
-        "Not all vinyl fencing performs the same in {stateAbbr}'s climate. Lower-end vinyl can become brittle under intense UV exposure and crack under impact. We install heavier-gauge vinyl rated for high-heat applications, with internal reinforcement in rails and posts for added rigidity. In {city}, where summer temperatures regularly exceed 90 degrees and afternoon thunderstorms roll through most weeks during hurricane season, material quality is not the place to cut corners.",
+      heading: "Installation Built for Florida Conditions",
+      content: "Vinyl fence panels interlock into aluminum-reinforced posts to handle wind loads. For {county} County, we size post embedment and concrete footings for the fence height and local wind exposure. Vinyl expands and contracts with temperature, so proper panel fitting matters — gaps that are too tight will buckle in summer heat. Our installations account for {stateAbbr}'s thermal range. Quality vinyl fences installed correctly typically last 20 to 30 years with minimal upkeep.",
     },
   ],
   gallery: {
-    heading: "Vinyl Fence Installations in {city}, {stateAbbr}",
+    heading: "Vinyl Fence Installations Across {county} County",
   },
   signsYouNeed: {
-    heading: "Signs It's Time to Replace Your Fence",
-    intro: "Vinyl fencing is built to last, but here are the indicators your current fence has run its course.",
+    heading: "Signs Your Vinyl Fence Needs Repair or Replacement",
+    intro: "Vinyl is durable, but it's not indestructible. Watch for these signs.",
     cards: [
       {
-        heading: "Panels Are Cracking or Splitting",
-        content:
-          "Cracked or split vinyl panels — often at stress points near posts — indicate the material has become brittle from age or UV exposure. Individual panels can sometimes be replaced, but widespread cracking usually means it's at end of life.",
+        heading: "Cracked or Broken Panels",
+        content: "Storms bring flying debris and sudden wind gusts that can crack vinyl panels. Cracked sections compromise privacy and should be replaced before moisture and insects get behind them.",
       },
       {
-        heading: "Posts Are Leaning",
-        content:
-          "Leaning posts on a vinyl fence are almost always a foundation issue, not a material issue. Shallow installation or soil erosion under the footing lets posts shift. The fence may look fine until a section tips or a panel pops out.",
+        heading: "Leaning Posts",
+        content: "Posts that have shifted out of vertical usually indicate footing failure — from saturated soil or storm pressure. Leaning posts stress the entire fence structure over time.",
       },
       {
-        heading: "Color Has Gone Chalky",
-        content:
-          "Quality vinyl holds its color for many years. A fence that has turned chalky, yellowed, or significantly faded was likely made from lower-grade material — cleaning rarely restores the appearance fully at that point.",
+        heading: "Discoloration or Chalking",
+        content: "Old vinyl can chalk or yellow from UV exposure if it wasn't UV-stabilized at manufacture. This is primarily cosmetic but signals the material is aging toward the end of its useful life.",
       },
       {
-        heading: "Storm Damage",
-        content:
-          "High winds can pop panels from rails or knock posts out of alignment. {businessName} handles post-storm vinyl fence repairs throughout {county} and can often replace individual sections without a full tear-out.",
+        heading: "Panel Gaps or Warping",
+        content: "Panels that no longer sit flush in their rails can admit insects, debris, and unwanted sightlines. This often results from post settling or improper initial installation that didn't account for thermal expansion.",
       },
     ],
   },
   process: {
-    heading: "Our Vinyl Fence Installation Process",
-    intro: "Here's what the process looks like from estimate to final walkthrough.",
+    heading: "How We Install Vinyl Fencing",
+    intro: "A straightforward process from estimate to completed installation.",
     steps: [
       {
-        heading: "Property Walk and Estimate",
-        content:
-          "We measure your fence line, discuss style and height options, note any grade changes or landscaping to work around, and check for underground utilities. You receive a written estimate covering materials and labor.",
+        heading: "Free On-Site Estimate",
+        content: "We visit the property, measure the fence line, assess grade changes and obstacles, and provide a written estimate with materials and labor clearly itemized.",
+      },
+      {
+        heading: "Permitting and Scheduling",
+        content: "We handle permit applications for residential fence installations in {city} and {county} County, then schedule installation once permits are approved.",
       },
       {
         heading: "Post Setting",
-        content:
-          "Vinyl fence posts are set in concrete to the correct depth for your soil conditions. Post depth is critical in sandy Florida soil — we don't shortcut this step. Posts need adequate time to cure before the panels go in.",
+        content: "Posts are set in concrete at the correct depth for the fence height and soil conditions. We allow adequate cure time before hanging panels to ensure the structure is stable.",
       },
       {
-        heading: "Panel and Rail Installation",
-        content:
-          "Rails are fitted to the posts and panels are secured in place. We check alignment continuously and adjust as needed for a level, straight run across the full fence line.",
-      },
-      {
-        heading: "Gates and Final Inspection",
-        content:
-          "Gate hardware is installed and every gate is tested for smooth operation and proper latching. We walk the completed fence with you before wrapping up — anything needing attention gets handled then.",
+        heading: "Panels, Gates, and Cleanup",
+        content: "Panels are fitted with proper spacing for thermal expansion. Gates are hung and adjusted for smooth, level operation. The site is cleared of materials and debris before we leave.",
       },
     ],
   },
   cta: {
-    heading: "Ready for a Low-Maintenance Vinyl Fence?",
-    content:
-      "Contact {businessName} for a free estimate on vinyl fence installation in {city} and throughout {county}. Call {phone} or fill out the form.",
-    ctaText: "Request Your Free Estimate",
+    heading: "Vinyl Fence Estimates in {city} — Call Today",
+    content: "Contact {businessName} at {phone} for a free estimate on vinyl fence installation in {city} or anywhere in {county} County.",
+    ctaText: "Get a Free Estimate",
   },
-  closing:
-    "{businessName} installs vinyl fencing throughout {county} — privacy, picket, and semi-privacy styles built to handle Florida's climate and hold their appearance for years.",
+  closing: "{businessName} installs vinyl fencing for homes throughout {city} and {county} County, {stateAbbr}. Call {phone} to schedule your estimate.",
 };
 export default vinylFenceContent;

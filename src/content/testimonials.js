@@ -1,23 +1,23 @@
 export const testimonials = [
   {
-    quote: "They installed a vinyl privacy fence along the back of our property near Kenilworth Boulevard. The crew was on time, worked clean, and left the yard neat. We've already had neighbors asking who did the work.",
-    name: "Donna R.",
-    location: "Sebring"
-  },
-  {
-    quote: "Needed cattle fencing on our property off SR-64 outside Wauchula. They understood the terrain and got the posts set deep enough to handle the herd. Finished ahead of schedule and priced it honestly.",
-    name: "Tommy B.",
-    location: "Wauchula"
-  },
-  {
-    quote: "A storm knocked out two sections of our wood fence near Lake Placid. They came out within two days, matched the existing boards, and had everything solid again. Good honest work.",
-    name: "Carol & Jim F.",
-    location: "Lake Placid"
-  },
-  {
-    quote: "Hired them for chain-link around our commercial lot on US-27 in Avon Park. Showed up when they said they would, finished on schedule, and the price matched the estimate exactly.",
+    quote: "They installed a 6-foot privacy fence along the back of our property off Garden Street last spring. Posts are solid, boards are level, and it held up through the whole storm season without any issues.",
     name: "Marcus T.",
-    location: "Avon Park"
+    location: "Titusville",
+  },
+  {
+    quote: "Had a section of chain-link pull away from the posts near the NASA Causeway side of our yard after a storm. They came out, assessed it, and had everything secured within the week. Straight shooters.",
+    name: "Diane W.",
+    location: "Merritt Island",
+  },
+  {
+    quote: "Needed a vinyl privacy fence around the pool on Dixon Blvd. They matched the style to the house, cleaned up the site, and the gate hardware is solid. No complaints after six months.",
+    name: "Robert K.",
+    location: "Cocoa",
+  },
+  {
+    quote: "Got quotes from three companies for a split-rail fence on our property up off Aurantia Road. These guys were fair on price and didn't try to oversell me on materials I didn't need for the acreage.",
+    name: "Susan P.",
+    location: "Mims",
   },
 ];
 export default testimonials;

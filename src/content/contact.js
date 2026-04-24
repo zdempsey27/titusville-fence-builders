@@ -1,19 +1,18 @@
 export const contactContent = {
   hero: {
-    heading: "Contact Sebring Fence Builders",
-    subtitle: "Get in touch for a free estimate or to ask questions about your fencing project.",
+    heading: "Contact Titusville Fence Builders",
+    subtitle: "Call or fill out the form to schedule a free on-site estimate.",
   },
   main: {
-    heading: "Let's Talk About Your Fence",
-    content:
-      "Whether you need a new installation, a repair, or just want to know what your options are, we're easy to reach. Call us directly or fill out the form and we'll get back to you promptly.",
+    heading: "Get in Touch",
+    content: "We serve Titusville and all of Brevard County. Reach us by phone during business hours or submit the form and we'll follow up to schedule your free estimate.",
   },
   contactInfo: {
     phoneLabel: "Phone",
     addressLabel: "Service Area",
-    addressText: "Sebring, {stateAbbr} and throughout Highlands County",
+    addressText: "Titusville, {stateAbbr} and throughout Brevard County",
     hoursLabel: "Business Hours",
-    hours: "Mon-Fri: 7:00 AM - 6:00 PM\nSat: 8:00 AM - 4:00 PM\nSun: Closed",
+    hours: "Mon–Fri: 7:00 AM – 6:00 PM\nSat: 8:00 AM – 2:00 PM\nSun: Closed",
     preferCallHeading: "Prefer to Call?",
   },
   form: {
@@ -24,19 +23,18 @@ export const contactContent = {
       email: "Email Address",
       phone: "Phone Number",
       address: "Property Address",
-      addressPlaceholder: "Street address where fence is needed",
+      addressPlaceholder: "123 Main St, Titusville, FL",
       service: "Service Needed",
-      message: "Project Details",
-      messagePlaceholder:
-        "Describe your fence project — type, size, any specifics we should know",
-      timeline: "Desired Timeline",
+      message: "Additional Details",
+      messagePlaceholder: "Tell us about your fence project — type of fence, approximate length, any specific requirements...",
+      timeline: "When Do You Need This Done?",
     },
     timelineOptions: [
-      { value: "asap", label: "As Soon As Possible" },
-      { value: "1-2-weeks", label: "Within 1-2 Weeks" },
+      { value: "asap", label: "As Soon as Possible" },
+      { value: "1-2-weeks", label: "Within 1–2 Weeks" },
       { value: "1-month", label: "Within a Month" },
-      { value: "flexible", label: "I'm Flexible" },
-      { value: "just-pricing", label: "Just Getting Pricing" },
+      { value: "planning", label: "Just Planning Ahead" },
+      { value: "flexible", label: "Flexible" },
     ],
   },
 };

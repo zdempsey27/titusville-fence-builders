@@ -1,99 +1,83 @@
 export const woodFenceContent = {
   seo: {
     title: "Wood Fence Installation in {city}, {stateAbbr} | {businessName}",
-    description:
-      "Wood fence installation in {city} and {county}. Privacy, picket, and custom wood fencing built for Florida's climate. Call {phone} for a free estimate.",
+    description: "Custom wood fence installation in {city} and {county} County, {stateAbbr}. Privacy, picket, board-on-board, and split-rail. Free estimates — call {phone}.",
   },
   hero: {
     heading: "Wood Fence Installation in {city}, {stateAbbr}",
-    subtitle:
-      "Classic wood fencing — privacy panels, picket styles, and custom builds — installed with the right materials and methods for Florida's climate.",
+    subtitle: "Classic wood fencing built with pressure-treated lumber and the right installation techniques for {stateAbbr}'s demanding coastal climate.",
     ctaText: "Get a Free Estimate",
   },
   intro: {
-    formHeading: "Request a Wood Fence Quote",
-    content:
-      "Wood fencing remains a popular choice in {city} and across {county} for its natural appearance and versatility. A properly built wood fence with the right lumber and construction methods holds up well in Florida's climate — the key is doing it right from the start. {businessName} builds wood fences using pressure-treated lumber and cedar, with construction techniques designed for the humidity, UV exposure, and storm season that come with life in the {region}.",
+    formHeading: "Free Wood Fence Estimate",
+    content: "Wood fencing remains a top choice for homeowners in {city} and throughout {county} County. It's versatile, customizable, and when built correctly with the right lumber, holds up well in Florida's environment. {businessName} installs privacy fences, board-on-board fences, picket fences, and split-rail styles using pressure-treated lumber that resists the moisture, UV exposure, and insects common in {county} County's coastal climate.",
   },
   sections: [
     {
-      heading: "Privacy Fencing That Actually Lasts in {stateAbbr}",
-      content:
-        "Board-on-board privacy fencing is our most common wood fence installation. The overlapping board design provides full privacy and creates a finished look on both sides of the fence line. We use pressure-treated pine or cedar depending on the application and client preference. All posts are set with concrete footings at depths appropriate for {city}'s sandy soil conditions. Skimping on post depth is the number-one reason wood fences fail early here — we don't do that.",
+      heading: "Building Wood Fences for Coastal Florida",
+      content: "Wood in {stateAbbr} faces real adversaries: moisture, humidity, intense UV, and wood-boring insects. The approach isn't to avoid wood — it's to use the right lumber and build it correctly. We use pressure-treated pine rated for ground contact where posts meet soil, and above-grade treated or cedar boards for pickets and rails above. Galvanized or stainless fasteners prevent rust streaks that degrade the wood around them. Proper post spacing distributes wind load evenly, which matters during the summer storm season that arrives in {county} County every year.",
     },
     {
-      heading: "Picket and Ranch-Style Wood Fences",
-      content:
-        "Not every yard needs full privacy. Picket fencing defines property lines and adds curb appeal without blocking sightlines or airflow — both useful in {stateAbbr}'s warm climate. Dog-ear and flat-top picket styles are available, and we can work to custom heights and spacing to suit your property and any HOA requirements. Ranch-rail and split-rail styles fit larger lots and rural properties where a decorative boundary matters more than enclosure.",
+      heading: "Wood Fence Styles for {city} Properties",
+      content: "Privacy fencing — typically 6 feet tall with closely spaced boards — is the most common installation we do for residential lots in {city} and surrounding communities. Board-on-board construction alternates boards on either side of the rails, giving a finished look from both sides with natural airflow that reduces wind pressure on the structure. Picket fences in 3 to 4 foot heights work well along front yards and garden borders. Split-rail fencing suits larger rural or semi-rural properties in North {county} County. Shadowbox, dog-ear, and lattice-top styles are also available.",
     },
     {
-      heading: "What Wood Fencing Requires in Florida",
-      content:
-        "Florida's humidity and UV exposure mean wood fencing has real maintenance requirements. Pressure-treated lumber significantly extends lifespan over untreated wood, and periodic staining or sealing will keep boards from drying, cracking, and graying prematurely. We'll be upfront about what a wood fence requires so you can make an informed choice between wood and lower-maintenance alternatives. Both have valid applications — the right choice depends on your priorities.",
+      heading: "Maintenance and Longevity",
+      content: "A wood fence in {stateAbbr}'s climate lasts 10 to 20 years with reasonable maintenance, longer with consistent upkeep. Sealing or staining every few years significantly extends its life by limiting moisture absorption. Regular inspection after storm season helps catch minor problems — a cracked board, a post softening at the base — before they become larger repairs. {businessName} handles both new installations and targeted repairs on existing fences.",
     },
   ],
   gallery: {
-    heading: "Wood Fence Installations in {county}",
+    heading: "Wood Fence Projects in {county} County",
   },
   signsYouNeed: {
     heading: "Signs Your Wood Fence Needs Attention",
-    intro: "{businessName} handles wood fence repairs and full replacements across {county}. Here's what to watch for.",
+    intro: "Catching problems early makes the difference between a repair and a full replacement.",
     cards: [
       {
-        heading: "Boards Are Rotting",
-        content:
-          "Rot usually starts at the base of boards where they sit near the soil, or where water collects at rail connections. Isolated rot can sometimes be repaired, but widespread decay means the fence has reached end of life.",
+        heading: "Rotting Posts or Boards",
+        content: "Soft spots at post bases or on boards near grade level indicate rot that spreads if ignored. Posts rotted at the soil line are a structural issue — the fence becomes unstable and sections can fall.",
       },
       {
-        heading: "Posts Are Shifting",
-        content:
-          "Wood posts that lean or rock indicate the concrete footing has failed or the post has rotted at ground level — the most common failure point. A leaning fence that isn't corrected will pull the entire run out of alignment.",
+        heading: "Leaning or Shifting Sections",
+        content: "Sections that are no longer vertical usually point to post failure below grade — rot, termite damage, or prolonged wet soil conditions that are common in low-lying parts of {county} County.",
       },
       {
-        heading: "Boards Are Splitting or Warping",
-        content:
-          "Splitting and warping are natural in wood exposed to {stateAbbr}'s intense sun and moisture cycles. Some movement is expected, but extensive warping that opens gaps in a privacy fence or creates structural weakness needs attention.",
+        heading: "Warped or Split Boards",
+        content: "Boards that have warped, cupped, or split allow water infiltration and gaps in privacy fencing. Individual boards can often be replaced without disturbing the rest of the fence.",
       },
       {
-        heading: "Storm or Wind Damage",
-        content:
-          "Summer storms in the {region} regularly push over fence sections or blow out individual boards. {businessName} repairs storm damage to wood fences throughout {county} quickly and without overselling replacement when repair will do.",
+        heading: "Loose or Missing Fasteners",
+        content: "Rusted fasteners or boards pulling away from rails signal hardware failure. This allows boards to come loose during high-wind events — a common outcome after {county} County's summer storm season.",
       },
     ],
   },
   process: {
-    heading: "Our Wood Fence Installation Process",
-    intro: "Here's how a wood fence project runs with {businessName}.",
+    heading: "Wood Fence Installation — How It Works",
+    intro: "Our process from first call to finished fence.",
     steps: [
       {
-        heading: "Estimate and Material Selection",
-        content:
-          "We walk your property, take measurements, and discuss lumber options — pressure-treated pine, cedar, or a combination. You'll know exactly what you're getting and what it costs before any work starts.",
+        heading: "On-Site Estimate",
+        content: "We come to the property, measure the fence line, note grade changes and obstacles, and discuss lumber type and style. You receive a written estimate with clear line items before any commitment.",
+      },
+      {
+        heading: "Permits and Materials",
+        content: "We handle permit applications for {city} and {county} County, then source quality pressure-treated lumber and hardware appropriate for the coastal environment.",
       },
       {
         heading: "Post Setting",
-        content:
-          "All posts are dug to proper depth and set in concrete. We let the concrete cure adequately before attaching rails — a step some contractors skip in a rush, which leads to fence movement before the job is even finished.",
+        content: "Posts are set in concrete at the correct depth for the fence height and soil conditions. We allow adequate cure time before attaching rails and boards.",
       },
       {
-        heading: "Rail and Board Installation",
-        content:
-          "Rails are attached to posts, and boards are installed with consistent spacing. We check level and alignment as we go — not just at the start and end of the run.",
-      },
-      {
-        heading: "Final Walkthrough",
-        content:
-          "We walk the completed fence with you and make any on-site adjustments. Gates are tested for operation, and the job site is cleaned up with old materials removed.",
+        heading: "Rails, Boards, and Gates",
+        content: "Rails are leveled, boards are installed at consistent spacing, and gates are hung with heavy-duty hardware. The site is cleaned up before we leave the property.",
       },
     ],
   },
   cta: {
-    heading: "Get a Quote on Wood Fencing in {city}",
-    content:
-      "{businessName} builds wood fences throughout {city} and {county}. Call {phone} or fill out the estimate form to get started.",
-    ctaText: "Request Your Free Estimate",
+    heading: "Get a Wood Fence Estimate in {city}",
+    content: "Call {businessName} at {phone} or submit the form for a free on-site estimate. We serve {city} and throughout {county} County.",
+    ctaText: "Request a Free Estimate",
   },
-  closing:
-    "A well-built wood fence from {businessName} starts with the right materials and the right methods — both matter more in {stateAbbr}'s demanding climate than in most parts of the country.",
+  closing: "{businessName} builds wood fences for homes and properties throughout {city} and {county} County, {stateAbbr}. Call {phone} for a free estimate.",
 };
 export default woodFenceContent;

@@ -1,99 +1,83 @@
 export const farmRanchFenceContent = {
   seo: {
-    title: "Farm & Ranch Fence Installation in {county} | {businessName}",
-    description:
-      "Agricultural fencing for farms and ranches in {county} and the {region}. Barbed wire, field fence, no-climb horse fence, pipe and rail. Call {phone}.",
+    title: "Farm & Ranch Fence Installation in {county} County | {businessName}",
+    description: "Agricultural fencing for farms, ranches, and rural properties in {county} County, {stateAbbr}. Pipe rail, high-tensile wire, no-climb horse fence. Call {phone}.",
   },
   hero: {
-    heading: "Farm & Ranch Fence Installation in {county}",
-    subtitle:
-      "Agricultural fencing built for working properties in {city} and the {region} — cattle operations, horse farms, and rural land across {county} and beyond.",
+    heading: "Farm & Ranch Fence Installation in {county} County",
+    subtitle: "Agricultural fencing built for North Brevard's rural properties, livestock operations, and large acreage in Mims, Scottsmoor, Oak Hill, and surrounding areas.",
     ctaText: "Get a Free Estimate",
   },
   intro: {
-    formHeading: "Request a Farm & Ranch Fence Quote",
-    content:
-      "Agricultural fencing is a different job than residential fencing. The scale is larger, the terrain is less predictable, and the fencing needs to contain animals reliably under real-world conditions. {businessName} installs farm and ranch fencing for cattle operations, horse properties, and rural landowners throughout {county} and the surrounding {region}. We understand what's actually required for working agricultural land in this part of Florida.",
+    formHeading: "Free Farm & Ranch Fence Estimate",
+    content: "Rural properties in {county} County — from the cattle and horse operations in Mims and the areas north of {city} to the larger residential acreage in Scottsmoor and Oak Hill — need fencing built for working land. {businessName} installs agricultural and ranch fencing using pipe rail, high-tensile wire, no-climb horse fence, field wire, and treated wood post configurations. We build fences that contain livestock, define large property boundaries, and hold up through the wet-season conditions that are hard on any outdoor structure.",
   },
   sections: [
     {
-      heading: "Fencing Options for Cattle and Livestock",
-      content:
-        "Cattle operations in {county} typically rely on barbed wire, high-tensile smooth wire, or woven field fence depending on herd size, terrain, and how the property is managed. Barbed wire remains the most cost-effective perimeter solution for large acreage. High-tensile wire is a good choice where low-maintenance fencing across long runs is the priority. Woven field fence provides a more secure barrier for mixed-use operations. {businessName} helps you choose the right combination of wire type, post spacing, and gate placement for how your operation actually works.",
+      heading: "Fencing Options for North {county} Agricultural Properties",
+      content: "Pipe rail is common for horse properties in {county} County — welded steel pipe provides a strong visual barrier that horses won't test the way they do wire. Two-rail and three-rail configurations work well for pasture perimeters where the goal is keeping horses in and defining the property boundary. No-climb woven wire attached between rails adds containment for smaller animals. High-tensile wire is appropriate for cattle operations and larger livestock enclosures where posts can be spaced further apart without sacrificing fence integrity.",
     },
     {
-      heading: "Horse-Safe Fencing for Equine Properties",
-      content:
-        "Horse fencing in {county} is a specialized application. Horses are harder on fencing than cattle, more prone to injury from barbed wire and sharp metal edges, and require fencing that's visible to them at speed to prevent collision. No-climb horse fence — a woven wire with tight spacing — is one of the most common choices for horse properties. Pipe and rail is the premium option where budget allows. We install all of these and can help you determine what fits your setup and acreage.",
+      heading: "Treated Post and Board Fencing",
+      content: "Traditional treated wood post and board fencing remains practical for farm properties wanting a classic look with solid containment. Pressure-treated 4x4 or 6x6 posts set in concrete, with multiple treated boards as a full barrier, work well for paddocks, small pastures, and property perimeters. {county} County's humid conditions mean lumber grade matters — we use stock with appropriate preservative treatment for ground contact. Board spacing is customized depending on the animals being contained and the level of security needed.",
     },
     {
-      heading: "Post Materials and Florida Soil Conditions",
-      content:
-        "Agricultural fencing in {stateAbbr} faces specific challenges from the soil side. Sandy, loose soil in much of {county} doesn't provide the same resistance to lateral force that heavier soils do — T-posts and wood line posts may need to be driven deeper or spaced closer for the same effective tension. Near wetland areas or poorly-drained land, post durability in wet conditions also matters. We've worked across {county} long enough to know where these issues show up and how to account for them.",
+      heading: "Field Wire and Perimeter Fencing for Large Acreage",
+      content: "For large property perimeters in the rural zones of North Brevard, high-tensile field wire with treated corner posts and line posts is the most cost-effective solution. Corner assemblies are built with proper bracing to handle the tensile loads of long wire runs. Line posts are spaced according to terrain and wire type — closer on sloped ground, wider on consistent flat runs. We tension wire correctly for the range {stateAbbr}'s heat and humidity cycle produces — under-tensioning is the most common cause of early fence failure on long agricultural runs.",
     },
   ],
   gallery: {
-    heading: "Farm & Ranch Fence Projects in {county}",
+    heading: "Agricultural Fence Projects in {county} County",
   },
   signsYouNeed: {
-    heading: "Signs Your Agricultural Fence Needs Attention",
-    intro: "Here are the most common issues that bring farm and ranch owners to {businessName}.",
+    heading: "Signs Your Farm Fence Needs Attention",
+    intro: "Agricultural fences cover long distances and damage is often discovered only after livestock has already gotten out.",
     cards: [
       {
-        heading: "Animals Are Getting Out",
-        content:
-          "A fence that's failing its primary job — keeping animals in — needs prompt attention. Livestock escaping through gaps, under sagging wire, or through compromised gates creates liability and safety problems that don't improve on their own.",
+        heading: "Leaning Corner Posts",
+        content: "Corner posts carry the tension load of all attached wire runs. A leaning corner post will progressively worsen and can cause a long run to lose tension throughout, compromising the entire fence line.",
       },
       {
-        heading: "Posts Are Leaning or Rotting",
-        content:
-          "Wood posts that lean or have started to rot at ground level are the most common failure point on older farm fences. Individual post replacement is sometimes possible, but a fence with multiple failing posts usually needs a more comprehensive rebuild.",
+        heading: "Sagging Wire Runs",
+        content: "High-tensile wire that has lost tension can sag enough for animals to go under or through. This results from ground settlement, post movement, or wire that was under-tensioned at installation.",
       },
       {
-        heading: "Wire Is Sagging or Breaking",
-        content:
-          "Wire that has lost tension — sagging in the middle of runs or pulling away from posts — no longer contains animals effectively. Retensioning works on some wire types; on others, replacement is the practical path.",
+        heading: "Rotted Post Bases",
+        content: "In the wet conditions common in low-lying {county} County areas, even treated posts eventually rot at the soil line. Soft spots at post bases are a structural failure waiting to compound into a downed section.",
       },
       {
-        heading: "Property Lines Are Unclear",
-        content:
-          "Agricultural land in {county} sometimes changes hands without clear fence line documentation. Installing perimeter fencing along surveyed property boundaries is a straightforward way to establish clear land definition.",
+        heading: "Storm Damage",
+        content: "Fallen trees and storm debris can take out fence sections across a large property, and the damage often goes undetected for days. A post-storm fence walk after hurricane season is worth doing every year.",
       },
     ],
   },
   process: {
-    heading: "How We Handle Farm & Ranch Fence Projects",
-    intro: "Agricultural fencing projects require more site work than residential jobs. Here's our process.",
+    heading: "Farm & Ranch Fence Installation Process",
+    intro: "Large acreage fence projects require careful upfront planning. Here's our approach.",
     steps: [
       {
-        heading: "Property Assessment",
-        content:
-          "We walk the fence line with you, note terrain changes, water crossings, gate locations, and any problem areas. Agricultural projects often cover significant acreage — taking time here saves complications later.",
+        heading: "Property Assessment and Planning",
+        content: "We walk the fence line with you, identify soil conditions and grade changes, discuss animal types and containment requirements, and provide a detailed written estimate before any work begins.",
       },
       {
-        heading: "Material Planning and Procurement",
-        content:
-          "Based on the assessment, we determine post type and spacing, wire type and gauge, and the number and placement of gates. Materials are sourced and confirmed before we start so the project runs without delays.",
+        heading: "Corner and Gate Post Installation",
+        content: "Corner posts and gate posts are the structural anchors of any agricultural fence. We set them in concrete with proper depth and bracing before stretching any wire.",
       },
       {
-        heading: "Installation",
-        content:
-          "Corner and end posts are set first as the foundation for the fence line. Line posts follow, with spacing and depth appropriate for the terrain and wire type. Wire is unrolled, attached, and tensioned to the correct specifications.",
+        heading: "Line Post Setting",
+        content: "Line posts are set at appropriate intervals for the fence type and terrain. Spacing is tighter on sloped or variable ground, wider where terrain is flat and consistent.",
       },
       {
-        heading: "Gates and Final Inspection",
-        content:
-          "Gates are set at planned locations, hung, and tested for proper function. We walk the completed fence line with you to confirm everything meets specifications and nothing was missed during installation.",
+        heading: "Wire or Board Installation and Tensioning",
+        content: "Wire is stretched to proper tension from corner to corner and attached to line posts at the correct height. Gates are built sturdy, hung plumb, and latched securely before we leave the property.",
       },
     ],
   },
   cta: {
-    heading: "Get a Quote on Agricultural Fencing in {county}",
-    content:
-      "{businessName} handles farm and ranch fence projects throughout {county} and the {region}. Call {phone} or fill out the form for a free estimate.",
-    ctaText: "Request Your Free Estimate",
+    heading: "Farm Fence Estimates in {county} County",
+    content: "Call {businessName} at {phone} for agricultural and ranch fencing in {city}, Mims, Oak Hill, Scottsmoor, and throughout {county} County.",
+    ctaText: "Get a Free Estimate",
   },
-  closing:
-    "From barbed wire perimeters to no-climb horse fencing, {businessName} installs agricultural fencing built for how the land and the animals actually use it.",
+  closing: "{businessName} builds farm and ranch fencing for agricultural properties throughout {county} County, {stateAbbr}. Call {phone} to discuss your project.",
 };
 export default farmRanchFenceContent;

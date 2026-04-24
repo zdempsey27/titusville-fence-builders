@@ -1,99 +1,83 @@
 export const commercialFencingContent = {
   seo: {
     title: "Commercial Fencing in {city}, {stateAbbr} | {businessName}",
-    description:
-      "Commercial fencing for businesses and industrial properties in {city} and {county}. Security perimeters, chain-link, ornamental iron, and access control. Call {phone}.",
+    description: "Commercial and industrial fencing in {city} and {county} County, {stateAbbr}. Security perimeters, access control, and high-traffic fencing. Call {phone}.",
   },
   hero: {
     heading: "Commercial Fencing in {city}, {stateAbbr}",
-    subtitle:
-      "Security perimeters, access control, and durable fencing for businesses, industrial sites, and multi-family properties throughout {county}.",
-    ctaText: "Get a Commercial Fence Quote",
+    subtitle: "Security perimeters, access control fencing, and durable enclosures for businesses and industrial properties throughout {county} County.",
+    ctaText: "Request a Commercial Estimate",
   },
   intro: {
-    formHeading: "Request a Commercial Fencing Quote",
-    content:
-      "Commercial fencing has different requirements than residential work — higher security demands, more traffic on the fence, often more complex access control needs, and regulatory compliance in some industries. {businessName} handles commercial fencing for businesses across {county} and the {region}: chain-link security perimeters, ornamental iron for commercial properties, high-security options for industrial sites, and fencing for multi-family housing and institutional facilities.",
+    formHeading: "Commercial Fencing Estimate",
+    content: "Commercial fencing projects require a different approach than residential — scale, security requirements, traffic volume, and permit complexity all increase. {businessName} installs commercial fencing for businesses, industrial facilities, construction sites, multi-family properties, and institutional projects throughout {city} and {county} County. Whether you need chain-link around a logistics yard, ornamental fencing along a commercial property front, or high-security fencing near the {region}'s industrial corridor, we have the experience and crew to handle it.",
   },
   sections: [
     {
-      heading: "Security Fencing for Businesses in {county}",
-      content:
-        "Commercial properties in and around {city} have varied security requirements depending on the type of business. Retail lots and business parks typically need perimeter definition with controlled access at vehicle entry points. Equipment yards, utility sites, and storage facilities require more robust fencing with anti-climb features. Industrial operations may need higher-security configurations with barbed wire or razor wire toppers. We assess the actual security requirements of your property and specify fencing that addresses them without over-engineering the solution.",
+      heading: "Commercial Security Fencing Options",
+      content: "The right fence for a commercial property depends on the required security level and how appearance factors into the business. Heavy-gauge chain-link with barbed wire or razor ribbon topping is the standard for industrial sites, storage facilities, and construction site perimeters in {county} County — cost-effective, durable, and a clear security boundary. For commercial properties where appearance matters alongside security, tubular steel or ornamental iron with anti-climb features provides a professional look without sacrificing function. Access control gates with automated operators, intercom, or card reader systems can be incorporated into any commercial installation.",
     },
     {
-      heading: "Commercial-Grade Chain-Link",
-      content:
-        "Commercial-grade chain-link is the backbone of most commercial fence projects in {county}. The specifications differ from residential: heavier gauge wire, larger post diameter, closer post spacing for taller installations, and commercial-grade gate hardware rated for daily use. Privacy slats, barbed wire extensions, and windscreen fabric are common additions. {businessName} installs commercial chain-link to the specifications the application requires — not residential materials on a commercial job.",
+      heading: "Construction Site and Temporary Fencing",
+      content: "Active construction sites in {city} and around {county} County require secured perimeters for liability, site safety, and material security. Chain-link panels on weighted base stands can be deployed quickly for temporary perimeters and reconfigured as the project evolves. Permanent security fencing is often installed at the start of a project and transitions to a finished property boundary fence at completion. {businessName} has experience coordinating fence installation with active construction schedules and working around site logistics near the KSC corridor and commercial developments throughout Brevard.",
     },
     {
-      heading: "Ornamental and Aesthetic Commercial Fencing",
-      content:
-        "Not all commercial fencing is purely utilitarian. Office parks, retail centers, restaurants, and professional services businesses along {city}'s commercial corridors benefit from fencing that's attractive and functional. Ornamental aluminum and wrought iron, decorative steel panels, and well-designed chain-link installations with matching gates can enhance a commercial property's appearance while meeting real security needs. {businessName} helps commercial clients find the balance between security requirements and the image the property presents.",
+      heading: "Multi-Family and Property Management Fencing",
+      content: "Apartment complexes, HOA communities, and multi-family properties in {county} County have specific fencing needs — pool safety perimeters compliant with {stateAbbr}'s pool barrier law, dumpster enclosures, parking lot perimeters, and amenity area fencing. These projects typically involve multiple fence types in one installation. We're experienced in the permit requirements specific to multi-family commercial properties in {county} County and understand the inspection process for pool barrier installations, which are subject to strict {stateAbbr} requirements.",
     },
   ],
   gallery: {
-    heading: "Commercial Fencing Projects in {county}",
+    heading: "Commercial Fence Projects in {county} County",
   },
   signsYouNeed: {
-    heading: "When to Upgrade Your Commercial Fencing",
-    intro: "Here are the situations that most commonly lead commercial property owners to call {businessName}.",
+    heading: "When Your Commercial Property Needs Fencing Attention",
+    intro: "Commercial fence problems tend to affect operations and liability before they get addressed.",
     cards: [
       {
-        heading: "Security Incidents at the Perimeter",
-        content:
-          "Trespassing, theft, or unauthorized access is often the catalyst for upgrading commercial fencing. A proper security perimeter with controlled access points addresses most perimeter vulnerabilities at a fraction of the cost of continued losses.",
+        heading: "Perimeter Gaps or Breaches",
+        content: "Any gap in a commercial security perimeter is a liability. Damaged sections, failed gate hardware, or missing panels need to be addressed immediately to maintain the integrity of the secured area.",
       },
       {
-        heading: "Existing Fence Is Aging or Failing",
-        content:
-          "Older commercial fencing with rusted sections, bent posts, and failing gate hardware doesn't project a professional image — and more importantly, it no longer fulfills the security function it was installed for.",
+        heading: "Corroded or Aging Framework",
+        content: "Heavy-gauge commercial chain-link and steel framework exposed to {county} County's coastal environment eventually degrades. Corroded framework weakens the entire fence system and creates an unprofessional appearance.",
       },
       {
-        heading: "New Construction or Property Expansion",
-        content:
-          "New buildings, parking lot expansions, and property reconfigurations often require new fencing to define the updated perimeter. Planning fencing as part of the construction project, not as an afterthought, produces better results.",
+        heading: "Non-Compliant Pool Barriers",
+        content: "{stateAbbr} law has specific requirements for pool safety barriers on commercial and multi-family properties. Non-compliant barriers create legal liability and can generate code violations that affect occupancy.",
       },
       {
-        heading: "Regulatory or Insurance Requirements",
-        content:
-          "Certain industries — childcare facilities, utilities, pool areas — have regulatory fencing requirements. Insurance requirements for some commercial properties also specify fence height and security configuration. {businessName} is familiar with common commercial fencing requirements in {stateAbbr}.",
+        heading: "Gate System Failure",
+        content: "Automated gate operators that malfunction, gates that won't secure, or access control hardware that fails all affect daily operations at commercial facilities. Gate repairs are handled as a priority.",
       },
     ],
   },
   process: {
-    heading: "Our Commercial Fencing Process",
-    intro: "Commercial projects require more coordination than residential work. Here's how {businessName} manages them.",
+    heading: "Commercial Fence Installation Process",
+    intro: "Commercial projects require more upfront planning. Here's how we approach them.",
     steps: [
       {
-        heading: "Site Assessment and Scope Development",
-        content:
-          "We visit the property, assess security and access requirements, review any regulatory specifications, and develop a detailed project scope. Commercial projects often require coordination with property managers or general contractors — we're accustomed to that.",
+        heading: "Site Survey and Scope Development",
+        content: "We conduct a full site survey to understand the property layout, security requirements, access points, and permit needs before estimating anything.",
       },
       {
-        heading: "Commercial-Grade Specification",
-        content:
-          "Commercial fencing specifications — post diameter, wire gauge, footing depth, gate hardware — are determined based on the application and any regulatory requirements. We don't apply residential standards to commercial projects.",
+        heading: "Commercial Permitting",
+        content: "Commercial fence installations in {city} and {county} County require permits with more detailed documentation than residential projects. We handle the permit process from application through final inspection.",
       },
       {
-        heading: "Installation and Coordination",
-        content:
-          "Installation is scheduled to minimize disruption to business operations where possible. Phased installation and coordination with other trades are manageable depending on the project. We communicate clearly about the schedule and any access requirements.",
+        heading: "Crew Mobilization and Installation",
+        content: "Commercial projects are staffed appropriately for the scope of work. We coordinate with site managers on access, scheduling, and any phasing requirements to minimize disruption to operations.",
       },
       {
-        heading: "Final Inspection and Documentation",
-        content:
-          "Completed installations are inspected against the project specification. Where required for permitting or insurance, we can provide documentation of the installed fence specifications. Gate systems are tested and any operators are commissioned.",
+        heading: "Inspection and Handoff",
+        content: "We coordinate final inspections where required, test all gate operators and access control systems, and provide documentation for warranty and permit closeout.",
       },
     ],
   },
   cta: {
-    heading: "Get a Commercial Fencing Quote in {city}",
-    content:
-      "{businessName} handles commercial fencing projects of all scales throughout {county} and the {region}. Call {phone} or submit the form for a free assessment and quote.",
-    ctaText: "Request a Commercial Fence Quote",
+    heading: "Commercial Fencing Estimates in {city}",
+    content: "Contact {businessName} at {phone} for commercial fencing projects in {city} and throughout {county} County. We work directly with business owners, property managers, and general contractors.",
+    ctaText: "Request a Commercial Estimate",
   },
-  closing:
-    "From small business perimeters to large industrial fencing projects, {businessName} brings the same commitment to correct specifications, quality materials, and professional installation to every commercial job.",
+  closing: "{businessName} provides commercial fencing for businesses and industrial properties throughout {city} and {county} County, {stateAbbr}. Call {phone} to discuss your project.",
 };
 export default commercialFencingContent;
